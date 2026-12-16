@@ -1,0 +1,9 @@
+[project]
+name = "polyglot-ir"
+version = "0.1.0"
+description = "Universal Typed IR cross-compiler for Python, JavaScript, C, C++, Rust, and VibeLang"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
